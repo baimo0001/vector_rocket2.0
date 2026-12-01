@@ -1,5 +1,22 @@
 # vector_rocket2.0
-Nebula Technology’s second-generation vector attitude control rocket open source plan
-In this generation of rockets, the structure is basically the same as the first generation, with only some minor adjustments during the assembly process. For the structural part, you can refer to: https://github.com/baimo0001/vector_rocket1.0 .
-For the hardware part, we replaced the main control board with Seeeduino XIAO, used the MPU6050 attitude sensor, and redrawn the PCB to make the hardware circuit part more stable.
-In the software part, Kalman filtering and PID control are added.
+
+**简体中文** | [English](README.en.md)
+
+这是 Nebula Technology 第二代矢量姿态控制火箭项目的资料仓库，收录了该版本的电子设计、软件和配套归档。
+
+## 二代版本的变化
+
+- **结构**沿用了第一代总体方案，调整了部分装配细节。
+- **电子设计**更新了主控和姿态传感器的选型，并重新绘制了电路板。
+- **软件**更新了姿态数据处理和控制逻辑。
+
+## 仓库资料
+
+| 类别 | 内容 |
+| --- | --- |
+| 软件记录 | 一份归档的 Arduino 草图。 |
+| 电子设计记录 | 两份 PCB 设计文件，分别采用 JSON 和 PCB 工程文件格式。 |
+| 配套资料 | 一份随项目保存的压缩归档。 |
+| 项目说明 | 简体中文和英文两份 README，介绍项目背景和资料结构。 |
+
+现存工程资料于 2024 年 4 月至 5 月陆续提交。各份资料的加入时间和后续修订可通过仓库的 Git 提交记录查看。
